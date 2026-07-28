@@ -1,0 +1,200 @@
+﻿  Aimbot.cpp
+  Esp.cpp
+D:\mjqb8hv\Hyperx-FiveM\src\Core\Features\Aimbot.hpp(2,10): error C1083: Não é possível abrir arquivo incluir: 'Includes/Includes.hpp': No such file or directory
+  (compilando o arquivo fonte 'Core/Features/Aimbot.cpp')
+  
+D:\mjqb8hv\Hyperx-FiveM\src\Core\Features\Esp.hpp(2,10): error C1083: Não é possível abrir arquivo incluir: 'Includes/Includes.hpp': No such file or directory
+  (compilando o arquivo fonte 'Core/Features/Esp.cpp')
+  
+  HandlingEditor.hpp
+D:\mjqb8hv\Hyperx-FiveM\src\Core\Features\Exploits\HandlingEditor.hpp(2,10): error C1083: Não é possível abrir arquivo incluir: 'Includes/Includes.hpp': No such file or directory
+  SilentAim.cpp
+D:\mjqb8hv\Hyperx-FiveM\src\Core\Features\SilentAim.hpp(2,10): error C1083: Não é possível abrir arquivo incluir: 'Includes/Includes.hpp': No such file or directory
+  (compilando o arquivo fonte 'Core/Features/SilentAim.cpp')
+  
+  Triggerbot.cpp
+D:\mjqb8hv\Hyperx-FiveM\src\Core\Features\Triggerbot.hpp(2,10): error C1083: Não é possível abrir arquivo incluir: 'Includes/Includes.hpp': No such file or directory
+  (compilando o arquivo fonte 'Core/Features/Triggerbot.cpp')
+  
+  Memory.cpp
+D:\mjqb8hv\Hyperx-FiveM\src\Core\SDK\Memory.hpp(2,10): error C1083: Não é possível abrir arquivo incluir: 'Core/SDK/Structs/Structs.hpp': No such file or directory
+  (compilando o arquivo fonte 'Core/SDK/Memory.cpp')
+  
+  Gui.cpp
+D:\mjqb8hv\Hyperx-FiveM\src\Gui\Gui.hpp(2,10): error C1083: Não é possível abrir arquivo incluir: 'Includes/Includes.hpp': No such file or directory
+  (compilando o arquivo fonte 'Gui/Gui.cpp')
+  
+  Overlay.cpp
+D:\mjqb8hv\Hyperx-FiveM\src\Gui\Overlay\Overlay.hpp(1,10): error C1083: Não é possível abrir arquivo incluir: 'Includes/Includes.hpp': No such file or directory
+  (compilando o arquivo fonte 'Gui/Overlay/Overlay.cpp')
+  
+  imgui.cpp
+D:\mjqb8hv\Hyperx-FiveM\src\Includes\ImGui\Files\imgui.cpp(941,10): error C1083: Não é possível abrir arquivo incluir: 'Includes/ImGui/Files/menu_settings.hpp': No such file or directory
+  imgui_demo.cpp
+  imgui_draw.cpp
+D:\mjqb8hv\Hyperx-FiveM\src\Includes\ImGui\Files\imgui_draw.cpp(4938,21): warning C4305: 'inicializando': truncamento de 'double' para 'float'
+  imgui_freetype.cpp
+D:\mjqb8hv\Hyperx-FiveM\src\Includes\ImGui\Files\imgui_freetype.cpp(41,10): error C1083: Não é possível abrir arquivo incluir: 'Includes/ImGui/Files/FreeType/include/ft2build.h': No such file or directory
+  imgui_impl_dx11.cpp
+C:\Program Files (x86)\Microsoft DirectX SDK (June 2010)\Include\dxgitype.h(12,9): warning C4005: 'DXGI_STATUS_OCCLUDED': redefinição de macro
+  (compilando o arquivo fonte 'Includes/ImGui/Files/imgui_impl_dx11.cpp')
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59309,9):
+      ver a definição anterior de "DXGI_STATUS_OCCLUDED"
+  
+C:\Program Files (x86)\Microsoft DirectX SDK (June 2010)\Include\dxgitype.h(13,9): warning C4005: 'DXGI_STATUS_CLIPPED': redefinição de macro
+  (compilando o arquivo fonte 'Includes/ImGui/Files/imgui_impl_dx11.cpp')
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59318,9):
+      ver a definição anterior de "DXGI_STATUS_CLIPPED"
+  
+C:\Program Files (x86)\Microsoft DirectX SDK (June 2010)\Include\dxgitype.h(14,9): warning C4005: 'DXGI_STATUS_NO_REDIRECTION': redefinição de macro
+  (compilando o arquivo fonte 'Includes/ImGui/Files/imgui_impl_dx11.cpp')
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59327,9):
+      ver a definição anterior de "DXGI_STATUS_NO_REDIRECTION"
+  
+C:\Program Files (x86)\Microsoft DirectX SDK (June 2010)\Include\dxgitype.h(15,9): warning C4005: 'DXGI_STATUS_NO_DESKTOP_ACCESS': redefinição de macro
+  (compilando o arquivo fonte 'Includes/ImGui/Files/imgui_impl_dx11.cpp')
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59336,9):
+      ver a definição anterior de "DXGI_STATUS_NO_DESKTOP_ACCESS"
+  
+C:\Program Files (x86)\Microsoft DirectX SDK (June 2010)\Include\dxgitype.h(16,9): warning C4005: 'DXGI_STATUS_GRAPHICS_VIDPN_SOURCE_IN_USE': redefinição de macro
+  (compilando o arquivo fonte 'Includes/ImGui/Files/imgui_impl_dx11.cpp')
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59345,9):
+      ver a definição anterior de "DXGI_STATUS_GRAPHICS_VIDPN_SOURCE_IN_USE"
+  
+C:\Program Files (x86)\Microsoft DirectX SDK (June 2010)\Include\dxgitype.h(17,9): warning C4005: 'DXGI_STATUS_MODE_CHANGED': redefinição de macro
+  (compilando o arquivo fonte 'Includes/ImGui/Files/imgui_impl_dx11.cpp')
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59354,9):
+      ver a definição anterior de "DXGI_STATUS_MODE_CHANGED"
+  
+C:\Program Files (x86)\Microsoft DirectX SDK (June 2010)\Include\dxgitype.h(18,9): warning C4005: 'DXGI_STATUS_MODE_CHANGE_IN_PROGRESS': redefinição de macro
+  (compilando o arquivo fonte 'Includes/ImGui/Files/imgui_impl_dx11.cpp')
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59363,9):
+      ver a definição anterior de "DXGI_STATUS_MODE_CHANGE_IN_PROGRESS"
+  
+C:\Program Files (x86)\Microsoft DirectX SDK (June 2010)\Include\dxgitype.h(21,9): warning C4005: 'DXGI_ERROR_INVALID_CALL': redefinição de macro
+  (compilando o arquivo fonte 'Includes/ImGui/Files/imgui_impl_dx11.cpp')
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59378,9):
+      ver a definição anterior de "DXGI_ERROR_INVALID_CALL"
+  
+C:\Program Files (x86)\Microsoft DirectX SDK (June 2010)\Include\dxgitype.h(22,9): warning C4005: 'DXGI_ERROR_NOT_FOUND': redefinição de macro
+  (compilando o arquivo fonte 'Includes/ImGui/Files/imgui_impl_dx11.cpp')
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59387,9):
+      ver a definição anterior de "DXGI_ERROR_NOT_FOUND"
+  
+C:\Program Files (x86)\Microsoft DirectX SDK (June 2010)\Include\dxgitype.h(23,9): warning C4005: 'DXGI_ERROR_MORE_DATA': redefinição de macro
+  (compilando o arquivo fonte 'Includes/ImGui/Files/imgui_impl_dx11.cpp')
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59396,9):
+      ver a definição anterior de "DXGI_ERROR_MORE_DATA"
+  
+C:\Program Files (x86)\Microsoft DirectX SDK (June 2010)\Include\dxgitype.h(24,9): warning C4005: 'DXGI_ERROR_UNSUPPORTED': redefinição de macro
+  (compilando o arquivo fonte 'Includes/ImGui/Files/imgui_impl_dx11.cpp')
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59405,9):
+      ver a definição anterior de "DXGI_ERROR_UNSUPPORTED"
+  
+C:\Program Files (x86)\Microsoft DirectX SDK (June 2010)\Include\dxgitype.h(25,9): warning C4005: 'DXGI_ERROR_DEVICE_REMOVED': redefinição de macro
+  (compilando o arquivo fonte 'Includes/ImGui/Files/imgui_impl_dx11.cpp')
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59414,9):
+      ver a definição anterior de "DXGI_ERROR_DEVICE_REMOVED"
+  
+C:\Program Files (x86)\Microsoft DirectX SDK (June 2010)\Include\dxgitype.h(26,9): warning C4005: 'DXGI_ERROR_DEVICE_HUNG': redefinição de macro
+  (compilando o arquivo fonte 'Includes/ImGui/Files/imgui_impl_dx11.cpp')
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59423,9):
+      ver a definição anterior de "DXGI_ERROR_DEVICE_HUNG"
+  
+C:\Program Files (x86)\Microsoft DirectX SDK (June 2010)\Include\dxgitype.h(27,9): warning C4005: 'DXGI_ERROR_DEVICE_RESET': redefinição de macro
+  (compilando o arquivo fonte 'Includes/ImGui/Files/imgui_impl_dx11.cpp')
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59433,9):
+      ver a definição anterior de "DXGI_ERROR_DEVICE_RESET"
+  
+C:\Program Files (x86)\Microsoft DirectX SDK (June 2010)\Include\dxgitype.h(28,9): warning C4005: 'DXGI_ERROR_WAS_STILL_DRAWING': redefinição de macro
+  (compilando o arquivo fonte 'Includes/ImGui/Files/imgui_impl_dx11.cpp')
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59442,9):
+      ver a definição anterior de "DXGI_ERROR_WAS_STILL_DRAWING"
+  
+C:\Program Files (x86)\Microsoft DirectX SDK (June 2010)\Include\dxgitype.h(29,9): warning C4005: 'DXGI_ERROR_FRAME_STATISTICS_DISJOINT': redefinição de macro
+  (compilando o arquivo fonte 'Includes/ImGui/Files/imgui_impl_dx11.cpp')
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59452,9):
+      ver a definição anterior de "DXGI_ERROR_FRAME_STATISTICS_DISJOINT"
+  
+C:\Program Files (x86)\Microsoft DirectX SDK (June 2010)\Include\dxgitype.h(30,9): warning C4005: 'DXGI_ERROR_GRAPHICS_VIDPN_SOURCE_IN_USE': redefinição de macro
+  (compilando o arquivo fonte 'Includes/ImGui/Files/imgui_impl_dx11.cpp')
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59461,9):
+      ver a definição anterior de "DXGI_ERROR_GRAPHICS_VIDPN_SOURCE_IN_USE"
+  
+C:\Program Files (x86)\Microsoft DirectX SDK (June 2010)\Include\dxgitype.h(31,9): warning C4005: 'DXGI_ERROR_DRIVER_INTERNAL_ERROR': redefinição de macro
+  (compilando o arquivo fonte 'Includes/ImGui/Files/imgui_impl_dx11.cpp')
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59471,9):
+      ver a definição anterior de "DXGI_ERROR_DRIVER_INTERNAL_ERROR"
+  
+C:\Program Files (x86)\Microsoft DirectX SDK (June 2010)\Include\dxgitype.h(32,9): warning C4005: 'DXGI_ERROR_NONEXCLUSIVE': redefinição de macro
+  (compilando o arquivo fonte 'Includes/ImGui/Files/imgui_impl_dx11.cpp')
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59480,9):
+      ver a definição anterior de "DXGI_ERROR_NONEXCLUSIVE"
+  
+C:\Program Files (x86)\Microsoft DirectX SDK (June 2010)\Include\dxgitype.h(33,9): warning C4005: 'DXGI_ERROR_NOT_CURRENTLY_AVAILABLE': redefinição de macro
+  (compilando o arquivo fonte 'Includes/ImGui/Files/imgui_impl_dx11.cpp')
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59489,9):
+      ver a definição anterior de "DXGI_ERROR_NOT_CURRENTLY_AVAILABLE"
+  
+C:\Program Files (x86)\Microsoft DirectX SDK (June 2010)\Include\dxgitype.h(34,9): warning C4005: 'DXGI_ERROR_REMOTE_CLIENT_DISCONNECTED': redefinição de macro
+  (compilando o arquivo fonte 'Includes/ImGui/Files/imgui_impl_dx11.cpp')
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59499,9):
+      ver a definição anterior de "DXGI_ERROR_REMOTE_CLIENT_DISCONNECTED"
+  
+C:\Program Files (x86)\Microsoft DirectX SDK (June 2010)\Include\dxgitype.h(35,9): warning C4005: 'DXGI_ERROR_REMOTE_OUTOFMEMORY': redefinição de macro
+  (compilando o arquivo fonte 'Includes/ImGui/Files/imgui_impl_dx11.cpp')
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59508,9):
+      ver a definição anterior de "DXGI_ERROR_REMOTE_OUTOFMEMORY"
+  
+C:\Program Files (x86)\Microsoft DirectX SDK (June 2010)\Include\d3d11.h(917,9): warning C4005: 'D3D11_ERROR_TOO_MANY_UNIQUE_STATE_OBJECTS': redefinição de macro
+  (compilando o arquivo fonte 'Includes/ImGui/Files/imgui_impl_dx11.cpp')
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59823,9):
+      ver a definição anterior de "D3D11_ERROR_TOO_MANY_UNIQUE_STATE_OBJECTS"
+  
+C:\Program Files (x86)\Microsoft DirectX SDK (June 2010)\Include\d3d11.h(918,9): warning C4005: 'D3D11_ERROR_FILE_NOT_FOUND': redefinição de macro
+  (compilando o arquivo fonte 'Includes/ImGui/Files/imgui_impl_dx11.cpp')
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59832,9):
+      ver a definição anterior de "D3D11_ERROR_FILE_NOT_FOUND"
+  
+C:\Program Files (x86)\Microsoft DirectX SDK (June 2010)\Include\d3d11.h(919,9): warning C4005: 'D3D11_ERROR_TOO_MANY_UNIQUE_VIEW_OBJECTS': redefinição de macro
+  (compilando o arquivo fonte 'Includes/ImGui/Files/imgui_impl_dx11.cpp')
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59842,9):
+      ver a definição anterior de "D3D11_ERROR_TOO_MANY_UNIQUE_VIEW_OBJECTS"
+  
+C:\Program Files (x86)\Microsoft DirectX SDK (June 2010)\Include\d3d11.h(920,9): warning C4005: 'D3D11_ERROR_DEFERRED_CONTEXT_MAP_WITHOUT_INITIAL_DISCARD': redefinição de macro
+  (compilando o arquivo fonte 'Includes/ImGui/Files/imgui_impl_dx11.cpp')
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59851,9):
+      ver a definição anterior de "D3D11_ERROR_DEFERRED_CONTEXT_MAP_WITHOUT_INITIAL_DISCARD"
+  
+C:\Program Files (x86)\Microsoft DirectX SDK (June 2010)\Include\d3d10.h(608,9): warning C4005: 'D3D10_ERROR_TOO_MANY_UNIQUE_STATE_OBJECTS': redefinição de macro
+  (compilando o arquivo fonte 'Includes/ImGui/Files/imgui_impl_dx11.cpp')
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59799,9):
+      ver a definição anterior de "D3D10_ERROR_TOO_MANY_UNIQUE_STATE_OBJECTS"
+  
+C:\Program Files (x86)\Microsoft DirectX SDK (June 2010)\Include\d3d10.h(609,9): warning C4005: 'D3D10_ERROR_FILE_NOT_FOUND': redefinição de macro
+  (compilando o arquivo fonte 'Includes/ImGui/Files/imgui_impl_dx11.cpp')
+      C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\shared\winerror.h(59808,9):
+      ver a definição anterior de "D3D10_ERROR_FILE_NOT_FOUND"
+  
+  imgui_impl_win32.cpp
+  imgui_tables.cpp
+  imgui_widgets.cpp
+D:\mjqb8hv\Hyperx-FiveM\src\Includes\ImGui\Files\imgui_widgets.cpp(41,10): error C1083: Não é possível abrir arquivo incluir: 'Includes/ImGui/Files/menu_settings.hpp': No such file or directory
+  MagicBullets.cpp
+D:\mjqb8hv\Hyperx-FiveM\src\Core\Features\MagicBullets.hpp(2,10): error C1083: Não é possível abrir arquivo incluir: 'Includes/Includes.hpp': No such file or directory
+  (compilando o arquivo fonte 'Core/Features/MagicBullets.cpp')
+  
+  Player.cpp
+D:\mjqb8hv\Hyperx-FiveM\src\Core\Features\Player.hpp(2,10): error C1083: Não é possível abrir arquivo incluir: 'Includes/Includes.hpp': No such file or directory
+  (compilando o arquivo fonte 'Core/Features/Player.cpp')
+  
+  main.cpp
+D:\mjqb8hv\Hyperx-FiveM\src\main.cpp(2,10): error C1083: Não é possível abrir arquivo incluir: 'Gui/Overlay/Overlay.hpp': No such file or directory
+  auth.cpp
+D:\mjqb8hv\Hyperx-FiveM\src\KeyAuth\includes.hpp(5,10): error C1083: Não é possível abrir arquivo incluir: 'Security/Api/json.hpp': No such file or directory
+  (compilando o arquivo fonte 'KeyAuth/auth.cpp')
+  
+  Gerando Código...
+  Compilando...
+  utils.cpp
+  Gerando Código...

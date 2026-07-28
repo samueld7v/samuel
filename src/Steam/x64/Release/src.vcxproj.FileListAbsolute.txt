@@ -1,0 +1,5 @@
+D:\mjqb8hv\Samuel Menu\Samuel Menu\Samuel Menu\src\x64\Release\D3DCompiler_43.dll
+D:\mjqb8hv\Samuel Menu\Samuel Menu\Samuel Menu\src\x64\Release\d3dx9_43.dll
+D:\mjqb8hv\Samuel Menu\Samuel Menu\Samuel Menu\src\x64\Release\d3dx10_43.dll
+D:\mjqb8hv\Samuel Menu\Samuel Menu\Samuel Menu\src\x64\Release\d3dx11_43.dll
+D:\mjqb8hv\Samuel Menu\Samuel Menu\Samuel Menu\src\Steam\x64\Release\src.vcxproj.Up2Date
